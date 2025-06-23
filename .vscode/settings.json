@@ -1,0 +1,19 @@
+{
+    "IDX.aI.enableInlineCompletion": true,
+    "IDX.aI.enableCodebaseIndexing": true,
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.preview.editor"
+    },
+    "material-icon-theme.activeIconPack": "react_redux",
+    "editor.fontFamily": "JetBrains Mono, 'Droid Sans Mono', 'monospace', monospace",
+    "workbench.colorCustomizations": {
+        "statusBar.background": "#333333",
+        "editor.lineHighlightBackground": "#ffffff1a",
+        "editor.wordHighlightBorder": "#7f848e",
+        "editorIndentGuide.background1": "#8f8888"
+    },
+    "editor.guides.bracketPairs": "active",
+    "editor.linkedEditing": true,
+    "editor.mouseWheelZoom": true,
+    "diffEditor.ignoreTrimWhitespace": false,
+}
